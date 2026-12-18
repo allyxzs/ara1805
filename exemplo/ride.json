@@ -1,0 +1,10 @@
+{
+  "distance_km": 8.5,
+  "speed_kmh": 18,
+  "elevation_m": 60,
+  "temperature_c": 21,
+  "rain": false,
+  "wind_kmh": 10,
+  "arrive_by": "08:30",
+  "night": false
+}
